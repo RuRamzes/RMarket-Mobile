@@ -1,0 +1,16 @@
+name: Предложение
+description: Предложить улучшение
+title: "[IDEA] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Ваше предложение
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Чем это поможет пользователям?
+    validations:
+      required: true
